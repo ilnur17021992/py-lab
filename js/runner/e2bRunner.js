@@ -1,7 +1,7 @@
 // js/runner/e2bRunner.js - Cloud Sandbox Runner using E2B (Firecracker Linux MicroVM)
 
 export const E2B_CONFIG = {
-  workerKeyUrl: 'https://crimson-glade-8f31.rahmatullin-ilnur-17021992.workers.dev/api/e2b/key',
+  workerKeyUrl: 'https://py-lab.rahmatullin-ilnur-17021992.workers.dev/api/e2b/key',
   defaultTimeoutMs: 300000 // 5 minutes
 };
 

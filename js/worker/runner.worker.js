@@ -15,7 +15,7 @@ self.requestInputFromMain = function(promptText) {
 };
 
 // Cloudflare Worker CORS Proxy for outgoing HTTP requests from Pyodide
-const CF_PROXY_URL = 'https://crimson-glade-8f31.rahmatullin-ilnur-17021992.workers.dev/?url=';
+const CF_PROXY_URL = 'https://py-lab.rahmatullin-ilnur-17021992.workers.dev/?url=';
 
 async function initPyodide() {
   if (pyodide) return pyodide;

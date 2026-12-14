@@ -12,7 +12,7 @@ globalThis.localStorage = {
 };
 
 test('E2B_CONFIG has required workerKeyUrl and defaultTimeoutMs', () => {
-  assert.equal(E2B_CONFIG.workerKeyUrl, 'https://crimson-glade-8f31.rahmatullin-ilnur-17021992.workers.dev/api/e2b/key');
+  assert.equal(E2B_CONFIG.workerKeyUrl, 'https://py-lab.rahmatullin-ilnur-17021992.workers.dev/api/e2b/key');
   assert.equal(E2B_CONFIG.defaultTimeoutMs, 300000);
 });
 

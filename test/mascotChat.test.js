@@ -12,7 +12,7 @@ import {
 } from '../js/ui/mascotChat.js';
 
 test('CHAT_CONFIG has required endpoint and model', () => {
-  assert.equal(CHAT_CONFIG.workerUrl, 'https://crimson-glade-8f31.rahmatullin-ilnur-17021992.workers.dev/api/chat');
+  assert.equal(CHAT_CONFIG.workerUrl, 'https://py-lab.rahmatullin-ilnur-17021992.workers.dev/api/chat');
   assert.equal(CHAT_CONFIG.model, 'qwen/qwen3.8-27b');
 });
 

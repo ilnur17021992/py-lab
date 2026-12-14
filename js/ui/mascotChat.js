@@ -4,7 +4,7 @@
  */
 
 export const CHAT_CONFIG = {
-  workerUrl: 'https://crimson-glade-8f31.rahmatullin-ilnur-17021992.workers.dev/api/chat',
+  workerUrl: 'https://py-lab.rahmatullin-ilnur-17021992.workers.dev/api/chat',
   model: 'qwen/qwen3.8-27b'
 };
 
